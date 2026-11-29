@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Dilithrottle_utils")(type "KiCad")(uri "${KIPRJMOD}/Dilithrottle_utils.kicad_sym")(options "")(descr ""))
+)

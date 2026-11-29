@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Dilithrott-easyedapro") (type "KiCad") (uri "${KIPRJMOD}/Dilithrott-easyedapro.kicad_sym") (options "") (descr ""))
+)
